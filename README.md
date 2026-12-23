@@ -1,13 +1,20 @@
-# Dragon on Ice: Downloads
+# Dragon on Ice
 
-Hier liegen die fertigen Spielpakete von **Dragon on Ice**, einem Kletterspiel mit einem kleinen Eisdrachen. Der Quellcode ist hier nicht enthalten.
+Ein kleiner Eisdrache klettert um einen gefrorenen Turm bis zur Drachenkrone. Für Windows, mit Maus und Tastatur oder Controller.
 
-## Spielen
+## Herunterladen
 
-1. Lade unter [Releases](../../releases/latest) die Datei `DragonOnIce_....zip` herunter.
-2. Entpacke sie ganz, zum Beispiel nach `C:\Spiele`.
-3. Starte `Dragon on Ice starten.exe`.
+**[Dragon on Ice installieren](https://github.com/DragonOnIce/dragon-on-ice-builds/releases/latest/download/DragonOnIce_Installieren.exe)** (empfohlen)
 
-Neue Versionen lädt das Startprogramm von selbst. Die übrigen Dateien im Release gehören zu diesen Updates, du brauchst sie nicht.
+Datei öffnen, „Ja“ klicken, fertig. Das Spiel lädt sich selbst, legt eine Verknüpfung auf den Desktop und hält sich danach aktuell. Entpacken ist nicht nötig.
 
-Windows zeigt beim ersten Start vielleicht eine Warnung, weil das Programm nicht mit einem gekauften Zertifikat signiert ist.
+**[Alles als Zip](https://github.com/DragonOnIce/dragon-on-ice-builds/releases/latest/download/DragonOnIce.zip)**: ganz entpacken, dann `Dragon on Ice starten.exe` öffnen.
+
+Beide Links führen immer zur neuesten Version.
+
+## Gut zu wissen
+
+- Windows zeigt beim ersten Start vielleicht eine Warnung, weil das Programm nicht mit einem gekauften Zertifikat signiert ist. Starte es nur, wenn du den Link vom Entwickler hast.
+- Die übrigen Dateien im Release gehören zu den automatischen Updates. Du brauchst sie nicht.
+- Entfernen: den Ordner `%LOCALAPPDATA%\Programs\Dragon on Ice` und die Verknüpfung löschen. Der Spielstand liegt unter `%LOCALAPPDATA%\DragonOnIce`.
+- Der Quellcode ist hier nicht enthalten.
