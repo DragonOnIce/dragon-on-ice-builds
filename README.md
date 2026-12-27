@@ -1,3 +1,5 @@
+<p align="center"><img src="Logo_DragonOnIce.png" alt="Dragon on Ice" width="360"></p>
+
 # Dragon on Ice
 
 Ein kleiner Eisdrache klettert um einen gefrorenen Turm bis zur Drachenkrone. Für Windows, mit Maus und Tastatur oder Controller.
@@ -18,3 +20,4 @@ Beide Links führen immer zur neuesten Version.
 - Die übrigen Dateien im Release gehören zu den automatischen Updates. Du brauchst sie nicht.
 - Entfernen: den Ordner `%LOCALAPPDATA%\Programs\Dragon on Ice` und die Verknüpfung löschen. Der Spielstand liegt unter `%LOCALAPPDATA%\DragonOnIce`.
 - Der Quellcode ist hier nicht enthalten.
+- Logo und Spiel: © Andreas Grams (DragonIce).
