@@ -21,3 +21,4 @@ Beide Links führen immer zur neuesten Version.
 - Entfernen: den Ordner `%LOCALAPPDATA%\Programs\Dragon on Ice` und die Verknüpfung löschen. Der Spielstand liegt unter `%LOCALAPPDATA%\DragonOnIce`.
 - Der Quellcode ist hier nicht enthalten.
 - Logo und Spiel: © Andreas Grams (DragonIce).
+- Lizenzen und Dank an alle, deren Arbeit im Spiel steckt: [LIZENZEN.txt](LIZENZEN.txt)
