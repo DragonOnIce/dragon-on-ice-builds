@@ -2,6 +2,19 @@
 
 Spiel, Figuren, Strecke und Texte: © 2026 Andreas Grams (alias DragonIce)
 Danke an alle, deren Arbeit in diesem Spiel steckt!
+Offizielle Seite / Official page: https://github.com/DragonOnIce/dragon-on-ice-builds
+
+--- ENGLISH SUMMARY ---
+Game, characters, track and texts: © 2026 Andreas Grams (alias DragonIce).
+Thanks to everyone whose work is part of this game!
+Fonts: Baloo 2, Roboto, Noto Sans CJK, Crimson Text (SIL Open Font License 1.1, part 1).
+"DOI Ost", "DOI Ja", "DOI Ko" and "DOI Zh" are reduced, renamed versions of Roboto and Noto Sans CJK
+under the same license. Unreal adds Droid Sans (Apache License 2.0), Noto Naskh Arabic and Noto Sans Thai (OFL).
+Official logo: commissioned from a designer, rights held by Andreas Grams.
+Memorial photo: family property, Andreas Grams.
+All other images, colors, materials, 3D models and sounds were made for this game. Simple basic shapes
+(cube, sphere, cylinder, cone) come from the Unreal Engine.
+Bundled components and trademarks are listed below; the full license texts follow in parts 1 to 7.
 
 --- UNREAL ENGINE ---
 DragonOnIce uses Unreal® Engine. Unreal® is a trademark or registered trademark
