@@ -9,6 +9,7 @@ Game, characters, track and texts: © 2026 Andreas Grams (alias DragonIce).
 Thanks to everyone whose work is part of this game!
 Fonts: Baloo 2, Roboto, Noto Sans CJK, Crimson Text (SIL Open Font License 1.1, part 1).
 Small dragon symbol in the text / Kleines Drachen-Symbol im Text: Noto Color Emoji, © Google Inc. (SIL Open Font License 1.1, part 1).
+Even-width letters for "Der Moment" in the credits / Gleich breite Schrift für „Der Moment" in den Credits: Liberation Mono, © Red Hat, Inc. (SIL Open Font License 1.1, part 1), modified and renamed / verändert und umbenannt.
 "DOI Ost", "DOI Ja", "DOI Ko" and "DOI Zh" are reduced, renamed versions of Roboto and Noto Sans CJK
 under the same license. Unreal adds Droid Sans (Apache License 2.0), Noto Naskh Arabic and Noto Sans Thai (OFL).
 Official logo: commissioned from a designer, rights held by Andreas Grams.
